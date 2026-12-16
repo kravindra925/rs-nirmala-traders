@@ -81,8 +81,9 @@ function render(filter=''){
     const label=document.createElement('div');label.textContent=c;
     el.style.cursor='pointer';
 el.addEventListener('click',()=>{
-  select.value=c;
-  document.getElementById('enquiry').scrollIntoView({behavior:'smooth'});
+    select.value = c;
+    select.dispatchEvent(new Event('change', { bubbles: true }));
+    document.getElementById('enquiry').scrollIntoView({behavior:'smooth'});
 });
 el.append(icon,label);
 grid.append(el);
