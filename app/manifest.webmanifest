@@ -1,0 +1,11 @@
+{
+  "name": "RS Nirmala Traders - Global Export & Import",
+  "short_name": "RS Nirmala",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#071b3d",
+  "icons": [
+    {"src":"assets/app-icon-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
