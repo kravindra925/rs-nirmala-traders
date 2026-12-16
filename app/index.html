@@ -79,7 +79,13 @@ function render(filter=''){
     const el=document.createElement('div');el.className='cat';
     const icon=document.createElement('span');icon.textContent='✦';
     const label=document.createElement('div');label.textContent=c;
-    el.append(icon,label);grid.append(el);
+    el.style.cursor='pointer';
+el.addEventListener('click',()=>{
+  select.value=c;
+  document.getElementById('enquiry').scrollIntoView({behavior:'smooth'});
+});
+el.append(icon,label);
+grid.append(el);
   });
 }
 categories.forEach(c=>{const o=document.createElement('option');o.textContent=c;o.value=c;select.append(o)});
