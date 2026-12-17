@@ -2,95 +2,51 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#071b3d">
-<meta name="description" content="RS Nirmala Traders — Global Export & Import. Explore product categories and send business enquiries.">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="icon" href="assets/app-icon-512.png">
-<title>RS Nirmala Traders | Global Export & Import</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RS Nirmala Traders — India fresh fruits and vegetables export.">
+<title>RS Nirmala Traders | India – Fresh Produce Export</title>
 <style>
-:root{--navy:#071b3d;--blue:#123b70;--gold:#c99a32;--cream:#f7f8fb;--ink:#172033}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink)}
-header{background:linear-gradient(135deg,#061630,#123b70);color:white;padding:22px 18px 28px;text-align:center}
-.logo{width:min(190px,55vw);height:150px;object-fit:contain;background:white;border-radius:16px;padding:6px}
-h1{font-size:clamp(23px,5vw,34px);margin:14px 0 5px}header p{margin:0;color:#e8edf7}
-.wrap{max-width:980px;margin:auto;padding:18px}
-.hero{background:white;border:1px solid #e3e7ef;border-radius:18px;padding:20px;margin-top:-12px;box-shadow:0 8px 26px #071b3d12}
-.hero h2{color:var(--navy);margin:0 0 8px}.hero p{line-height:1.55;margin:0}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.btn{display:inline-block;border:0;border-radius:10px;padding:12px 16px;text-decoration:none;font-weight:700;background:var(--navy);color:white;cursor:pointer}
-.btn.gold{background:var(--gold);color:#111}.section-title{color:var(--navy);margin:28px 0 12px}
-.search{width:100%;padding:14px;border:1px solid #ccd3df;border-radius:10px;font-size:16px;background:white}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:14px}
-.cat{background:white;border:1px solid #e2e7ef;border-radius:13px;padding:16px;min-height:76px;display:flex;align-items:center;gap:12px;font-weight:700}
-.cat span{display:grid;place-items:center;background:#f4ead2;color:#73500c;width:36px;height:36px;border-radius:10px;flex:none}
-form{background:white;border:1px solid #e2e7ef;border-radius:16px;padding:18px;display:grid;gap:12px}
-input,select,textarea{width:100%;padding:13px;border:1px solid #ccd3df;border-radius:9px;font:inherit;background:white}
-textarea{min-height:110px;resize:vertical}
-footer{margin-top:30px;background:var(--navy);color:#eaf0fa;padding:24px 18px;text-align:center;line-height:1.8}
-footer a{color:#f1c76e}
-.small{font-size:13px;color:#647084}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#102c55;background:#fff}
+a{text-decoration:none;color:inherit}
+.top{background:#07549a;color:#fff;padding:10px 4%;display:flex;justify-content:center;align-items:center;gap:28px;flex-wrap:wrap;font-size:15px}
+.top a{color:#fff}
+.nav{background:#fff;min-height:74px;padding:10px 4%;display:flex;align-items:center;justify-content:space-between;gap:20px;box-shadow:0 2px 8px #00000012}
+.brand{font-family:Georgia,serif;font-size:clamp(22px,3vw,32px);font-weight:bold;color:#07549a;white-space:nowrap}
+.brand span{color:#087a2c}
+.links{display:flex;align-items:center;gap:clamp(12px,2.2vw,32px);font-weight:bold;font-size:15px}
+.links a:hover{color:#078a31}
+.wa{background:#079b35;color:#fff!important;padding:12px 18px;border-radius:24px;font-weight:bold;white-space:nowrap}
+.hero-image{width:100%;height:auto;display:block}
+@media(max-width:760px){
+ .top{gap:8px 16px;font-size:12px;padding:10px 3%}
+ .nav{min-height:68px;padding:10px 4%;flex-wrap:wrap}
+ .links{width:100%;justify-content:space-between;gap:8px;font-size:12px;flex-wrap:wrap}
+ .wa{padding:8px 12px}
+}
 </style>
 </head>
 <body>
-<header>
-<img class="logo" src="assets/rs-nirmala-logo.jpg" alt="RS Nirmala Traders logo">
-<h1>RS Nirmala Traders</h1>
-<p>GLOBAL EXPORT &amp; IMPORT</p>
-</header>
-<main class="wrap">
-<section class="hero">
-<h2>Connecting Businesses Across Borders</h2>
-<p>Explore our product categories and contact us for product details, bulk requirements, export enquiries and import enquiries. Share your requirement and our team can follow up with you.</p>
-<div class="actions">
-<a class="btn gold" href="#enquiry">Send Business Enquiry</a>
-<a class="btn" href="https://wa.me/919110150178" target="_blank" rel="noopener">WhatsApp Us</a>
+<div class="top">
+  <a href="mailto:kravindra925@gmail.com">✉ kravindra925@gmail.com</a>
+  <a href="tel:+919110150178">☎ +91 91101 50178</a>
+  <span>📍 Ranchi, Jharkhand, India</span>
+  <a class="wa" href="https://wa.me/919110150178">WhatsApp</a>
 </div>
-</section>
-<h2 class="section-title">Our Product Categories</h2>
-<input class="search" id="search" type="search" placeholder="Search product categories…">
-<div class="grid" id="categories"></div>
-<h2 class="section-title" id="enquiry">Buyer / Supplier Enquiry</h2>
-<form id="enquiryForm">
-<input name="name" placeholder="Your name / Company name" required>
-<input name="email" type="email" placeholder="Email address" required>
-<input name="country" placeholder="Country">
-<select name="type" required><option value="">Enquiry type</option><option>Export Enquiry</option><option>Import Enquiry</option><option>Bulk Order</option><option>Request a Quotation (RFQ)</option><option>General Business Enquiry</option></select>
-<select name="category"><option value="">Select product category</option></select>
-<textarea name="message" placeholder="Please describe the product, quantity and specifications" required></textarea>
-<button class="btn gold" type="submit">Send Enquiry by Email</button>
-<p class="small">This starter app opens your email app with the enquiry details. A server-backed enquiry inbox can be added later.</p>
-</form>
+<header class="nav">
+  <a class="brand" href="#home">RS <span>Nirmala Traders</span></a>
+  <nav class="links" aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#products">Products</a>
+    <a href="#export">Export</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact Us</a>
+  </nav>
+</header>
+<main id="home">
+  <img class="hero-image" src="homepage-banner.jpg" alt="RS Nirmala Traders — exporting fresh fruits and vegetables from India">
 </main>
-<footer>
-<strong>RS Nirmala Traders</strong><br>Global Export &amp; Import<br>
-Website: <a href="https://rsnirmalatraders.com">rsnirmalatraders.com</a><br>
-Email: <a href="mailto:kravindra925@gmail.com">kravindra925@gmail.com</a><br>
-Phone / WhatsApp: <a href="tel:+919110150178">+91 91101 50178</a><br>
-IEC: CDQPK1725F
-</footer>
-<script>
-const categories = ["Agricultural Products","Rice & Food Grains","Fruits & Vegetables","Spices & Masala","Pulses & Lentils","Edible Oils","Processed Food","Tea & Coffee","Sugar & Jaggery","Textiles & Garments","Leather Products","Handicrafts","Iron & Steel","Metal Products","Construction Materials","Industrial Products","Machinery & Equipment","Electrical Products","Plastic & Packaging","Chemicals & Raw Materials","Paper & Stationery","Wood & Furniture","Household Products","Other Products"];
-const grid = document.getElementById('categories');
-const select = document.querySelector('select[name="category"]');
-function render(filter=''){
-  grid.innerHTML='';
-  categories.filter(c=>c.toLowerCase().includes(filter.toLowerCase())).forEach((c,i)=>{
-    const el=document.createElement('div');el.className='cat';
-    const icon=document.createElement('span');icon.textContent='✦';
-    const label=document.createElement('div');label.textContent=c;
-    el.append(icon,label);grid.append(el);
-  });
-}
-categories.forEach(c=>{const o=document.createElement('option');o.textContent=c;o.value=c;select.append(o)});
-render();
-document.getElementById('search').addEventListener('input',e=>render(e.target.value));
-document.getElementById('enquiryForm').addEventListener('submit',e=>{
- e.preventDefault();const d=new FormData(e.target);
- const body=[...d.entries()].map(([k,v])=>k+': '+v).join('\n');
- const subject=encodeURIComponent('Business Enquiry - RS Nirmala Traders');
- location.href='mailto:kravindra925@gmail.com?subject='+subject+'&body='+encodeURIComponent(body);
-});
-if('serviceWorker' in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js').catch(()=>{}));}
-</script>
-</body></html>
+</body>
+</html>
